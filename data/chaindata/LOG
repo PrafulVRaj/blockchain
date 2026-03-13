@@ -1,0 +1,5 @@
+2026/03/13-09:01:08.577 3cbc Recovering log #19
+2026/03/13-09:01:08.578 3cbc Level-0 table #21: started
+2026/03/13-09:01:08.580 3cbc Level-0 table #21: 283 bytes OK
+2026/03/13-09:01:08.582 3cbc Delete type=0 #19
+2026/03/13-09:01:08.582 3cbc Delete type=3 #17

@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@crypto/*": ["src/crypto/*"],
+      "@core/*": ["src/core/*"],
+      "@consensus/*": ["src/consensus/*"],
+      "@network/*": ["src/network/*"],
+      "@state/*": ["src/state/*"],
+      "@mempool/*": ["src/mempool/*"],
+      "@vm/*": ["src/vm/*"],
+      "@api/*": ["src/api/*"],
+      "@wallet/*": ["src/wallet/*"],
+      "@config/*": ["src/config/*"],
+      "@cli/*": ["src/cli/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "tests"]
+}
